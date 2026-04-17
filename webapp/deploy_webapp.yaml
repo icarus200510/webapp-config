@@ -14,5 +14,5 @@ spec:
         app: webapp
     spec:
       containers:
-        - image: icarus200510/webapp:1.0
+        - image: icarus200510/webapp:20260417051938_1
           name: webapp-container
