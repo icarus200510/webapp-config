@@ -8,7 +8,7 @@ metadata:
 spec:
   description: CICD Project
   sourceRepos:
-  - 'https://github.com/sysinstructor/webapp-config.git'
+  - 'https://github.com/icarus200510/webapp-config.git'
 
   destinations:
   - namespace: default
